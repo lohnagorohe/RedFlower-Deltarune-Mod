@@ -1,0 +1,25 @@
+experiment,target,test_set,model,samples,MAE,RMSE,R2
+HP_original,loss_ratio,original_test,Attack Mean,10,0.04935135135135134,0.057137717602533625,0.6467882657899728
+HP_original,loss_ratio,original_test,Decision Tree,10,0.04935135135135134,0.057137717602533625,0.6467882657899728
+HP_original,loss_ratio,volunteer_test,Attack Mean,10,0.042891891891891895,0.06205660838513403,0.6736022436537381
+HP_original,loss_ratio,volunteer_test,Decision Tree,10,0.042891891891891895,0.06205660838513403,0.6736022436537381
+HP_original,loss_ratio,special_test,Attack Mean,5,0.1703783783783784,0.18091626222421364,-7.198243559718968
+HP_original,loss_ratio,special_test,Decision Tree,5,0.1703783783783784,0.18091626222421364,-7.198243559718968
+HP_extended,loss_ratio,original_test,Attack Mean,10,0.08171171171171171,0.09212679743845285,0.08174924307882525
+HP_extended,loss_ratio,original_test,Decision Tree,10,0.05614864864864866,0.0690119271723228,0.48472667857368645
+HP_extended,loss_ratio,volunteer_test,Attack Mean,10,0.06644144144144144,0.0866747434943332,0.3632686656000782
+HP_extended,loss_ratio,volunteer_test,Decision Tree,10,0.07273648648648649,0.12574563041433298,-0.34016075958575365
+HP_extended,loss_ratio,special_test,Attack Mean,5,0.10789189189189188,0.1220309162363803,-2.7299700754618774
+HP_extended,loss_ratio,special_test,Decision Tree,5,0.07635135135135136,0.09611756634212347,-1.314041459309133
+Events_original,damage_events,original_test,Attack Mean,10,1.0699999999999998,1.2186057606953942,0.477112676056338
+Events_original,damage_events,original_test,Decision Tree,10,1.0699999999999998,1.2186057606953942,0.477112676056338
+Events_original,damage_events,volunteer_test,Attack Mean,10,1.0100000000000002,1.3729530217745982,0.4891598915989158
+Events_original,damage_events,volunteer_test,Decision Tree,10,1.0100000000000002,1.3729530217745982,0.4891598915989158
+Events_original,damage_events,special_test,Attack Mean,5,2.56,2.7451775898837583,-5.28
+Events_original,damage_events,special_test,Decision Tree,5,2.56,2.7451775898837583,-5.28
+Events_extended,damage_events,original_test,Attack Mean,10,1.6066666666666667,1.8263503375736967,-0.17449139280125192
+Events_extended,damage_events,original_test,Decision Tree,10,1.1466666666666667,1.2550343067466765,0.4453834115805948
+Events_extended,damage_events,volunteer_test,Attack Mean,10,1.1066666666666667,1.6234394215847894,0.28575730201746463
+Events_extended,damage_events,volunteer_test,Decision Tree,10,1.1966666666666668,1.4701851735221807,0.4142426979825353
+Events_extended,damage_events,special_test,Attack Mean,5,1.6666666666666667,1.8849108437506767,-1.9607407407407407
+Events_extended,damage_events,special_test,Decision Tree,5,1.2666666666666666,1.8499249234015476,-1.8518518518518516

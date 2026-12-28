@@ -1,0 +1,5 @@
+experiment,target,training_samples,feature_set,features,max_depth,min_samples_leaf,actual_depth,leaves,CV_MAE,CV_RMSE,baseline_CV_MAE,baseline_CV_RMSE,CV_improvement
+HP_original,loss_ratio,20,A_attack,attack_id,1,5,1,2,0.0693388030888031,0.11329666253380032,0.0693388030888031,0.11329666253380034,0.0
+HP_extended,loss_ratio,30,C_attack_history,"attack_id, previous_loss, average_loss, history_count",2,5,2,4,0.09062012012012012,0.12562138561193953,0.10110706860706863,0.1335301888354887,0.010486948486948505
+Events_original,damage_events,20,A_attack,attack_id,1,5,1,2,0.9,1.2223863204104217,0.9,1.2223863204104217,0.0
+Events_extended,damage_events,30,F_damage_history,"attack_id, previous_damage_events, history_count",3,3,3,8,1.327222222222222,1.6478184231144994,1.6044871794871798,1.8428110316460407,0.2772649572649577

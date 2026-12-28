@@ -1,0 +1,6 @@
+session_id,trial_id,attack_id,actual,attack_mean,decision_tree
+10,1,11,0,3.9,3.9
+10,2,11,1,3.9,3.9
+10,3,10,0,2.2,2.2
+10,4,11,1,3.9,3.9
+10,5,11,3,3.9,3.9
